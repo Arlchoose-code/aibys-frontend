@@ -140,4 +140,4 @@ npm run start     # Production server
 
 ## Author
 
-**Syahril Haryono** — [github.com/Arlchoose-code](https://github.com/Arlchoose-code) · [arlchoose.id](https://arlchoose.id)
+**Syahril Haryono** — [github.com/Arlchoose-code](https://github.com/Arlchoose-code) · [arlab.my.id](https://arlab.my.id)
